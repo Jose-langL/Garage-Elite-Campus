@@ -30,7 +30,9 @@ CREATE TABLE Mecanicos(
 
 CREATE TABLE Servicios(
     id INT AUTO_INCREMENT PRIMARY KEY,
-    tipo_servicio VARCHAR(100) NOT NULL
+    tipo_servicio VARCHAR(100) NOT NULL,
+    descripcion VARCHAR(210) NOT NULL, 
+    costo DECIMAL(6,2); NOT NULL,
 );
 
 

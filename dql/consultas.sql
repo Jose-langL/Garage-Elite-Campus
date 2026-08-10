@@ -3,10 +3,6 @@
 							CONSULTAS
 ------------------------------------------------------------------
 */
-
-ALTER TABLE Servicios ADD COLUMN descripcion VARCHAR(210);
-ALTER TABLE Servicios ADD COLUMN costo DECIMAL(6,2);
-
 /*
 ------------------------------------------------------------------
 			CONSULTAS ALMACENADAS CRUD
